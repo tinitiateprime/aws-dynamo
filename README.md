@@ -2,6 +2,6 @@
 
 
 # AWS DYNAMO
-&copy; TINITIATE.COM
+> Venkata Bhattaram & Jay Kumsi &copy; TINITIATE.COM
 
 ## Introduction to AWS Dynamo
